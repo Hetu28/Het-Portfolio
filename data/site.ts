@@ -112,7 +112,7 @@ export const siteSettings: SiteSettings = {
   socials: {
     instagram: "https://www.instagram.com/hetu_creatives?utm_source=ig_web_button_share_sheet&mdxt=ZDNlZDc0MzIxNw==",
     youtube: "https://youtube.com/@hetucreatives?si=IOtVrETWzDJg_-4Q",
-    linkedin: "https://linkedin.com/",
+    linkedin: "https://www.linkedin.com/in/hetucreatives/",
     behance: "https://behance.net/",
   },
   footer: {
