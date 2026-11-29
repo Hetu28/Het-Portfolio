@@ -1,13 +1,13 @@
 @echo off
-title Restore to Latest Save Point (2026-11-29 19:04:53)
+title Restore to Latest Save Point (2026-11-30 00:41:50)
 color 0E
 echo ========================================================
 echo        HET PATEL PORTFOLIO - RESTORE POINT RECOVERY
 echo ========================================================
 echo.
-echo Restoring project to Save Point: 2026-11-29 19:04:53 ...
+echo Restoring project to Save Point: 2026-11-30 00:41:50 ...
 echo.
 xcopy /E /Y /I "D:\A.I\het-portfolio\.restore_points\latest\*" "D:\A.I\het-portfolio\"
 echo.
-echo [OK] Restore complete! Project is reverted to 2026-11-29 19:04:53.
+echo [OK] Restore complete! Project is reverted to 2026-11-30 00:41:50.
 pause
