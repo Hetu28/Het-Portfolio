@@ -6,10 +6,18 @@ import { Play, Maximize2, X } from "lucide-react";
 import { siteSettings } from "@/data/site";
 import { motion, AnimatePresence } from "framer-motion";
 
+function getYouTubeId(url: string): string | null {
+  const match = url.match(
+    /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([a-zA-Z0-9_-]{11})/
+  );
+  return match ? match[1] : null;
+}
+
 export default function Showreel() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [mounted, setMounted] = useState(false);
   const { showreel } = siteSettings;
+  const youtubeId = getYouTubeId(showreel.videoUrl);
 
   useEffect(() => {
     setMounted(true);
@@ -80,17 +88,25 @@ export default function Showreel() {
                 boxShadow: "0 40px 120px -40px var(--glow)",
               }}
             >
-              {/* Background Looping Video Preview */}
-              <video
-                className="absolute inset-0 w-full h-full object-cover"
-                autoPlay
-                muted
-                loop
-                playsInline
-                poster={showreel.posterUrl}
-              >
-                <source src={showreel.videoUrl} type="video/mp4" />
-              </video>
+              {/* Background Preview (Poster for YouTube, Looping Video for MP4) */}
+              {youtubeId ? (
+                <img
+                  src={showreel.posterUrl}
+                  alt="Het Patel 2026 Showreel"
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                />
+              ) : (
+                <video
+                  className="absolute inset-0 w-full h-full object-cover"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  poster={showreel.posterUrl}
+                >
+                  <source src={showreel.videoUrl} type="video/mp4" />
+                </video>
+              )}
 
               {/* Gradient Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/30 pointer-events-none" />
@@ -116,7 +132,7 @@ export default function Showreel() {
               <div className="absolute top-6 left-6 flex items-center gap-3">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)] animate-pulse" />
                 <span className="text-[10px] tracking-[0.3em] text-white/80 uppercase font-semibold">
-                  REEL • 2025
+                  REEL • 2026
                 </span>
               </div>
 
@@ -126,11 +142,11 @@ export default function Showreel() {
               </div>
 
               <div className="absolute bottom-6 left-6 text-[11px] tracking-[0.22em] text-white/70 font-serif-editorial italic">
-                A four-minute film about frames that stayed.
+                Selected works across narrative, documentary &amp; commercial.
               </div>
 
               <div className="absolute bottom-6 right-6 text-[10px] tracking-[0.3em] text-white/70 font-medium">
-                03:52
+                01:03
               </div>
             </div>
           </div>
@@ -160,14 +176,24 @@ export default function Showreel() {
                   className="relative w-full max-w-6xl lg:max-w-7xl xl:max-w-[1360px] aspect-video rounded-2xl sm:rounded-3xl overflow-hidden border border-white/15 shadow-[0_40px_140px_rgba(0,0,0,0.95)] bg-black"
                   onClick={(e) => e.stopPropagation()}
                 >
-                  <video
-                    controls
-                    autoPlay
-                    className="w-full h-full object-cover"
-                    poster={showreel.posterUrl}
-                  >
-                    <source src={showreel.videoUrl} type="video/mp4" />
-                  </video>
+                  {youtubeId ? (
+                    <iframe
+                      src={`https://www.youtube.com/embed/${youtubeId}?autoplay=1&rel=0&modestbranding=1`}
+                      title="Het Patel 2026 Showreel"
+                      className="w-full h-full border-0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                      allowFullScreen
+                    />
+                  ) : (
+                    <video
+                      controls
+                      autoPlay
+                      className="w-full h-full object-cover"
+                      poster={showreel.posterUrl}
+                    >
+                      <source src={showreel.videoUrl} type="video/mp4" />
+                    </video>
+                  )}
                 </div>
               </motion.div>
             )}

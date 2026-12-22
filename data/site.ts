@@ -83,8 +83,8 @@ export const siteSettings: SiteSettings = {
     ],
   },
   showreel: {
-    videoUrl: "https://cdn.pixabay.com/video/2020/05/25/40130-424076663_large.mp4",
-    posterUrl: "https://images.unsplash.com/photo-1627133805103-ce2d34ccdd37?crop=entropy&cs=srgb&fm=jpg&q=85&w=2000",
+    videoUrl: "https://youtu.be/saqAEw04UYM?si=BuV0wvzDVgYc-j4P",
+    posterUrl: "/images/showreel-2026-poster.jpg",
   },
   about: {
     eyebrow: "ABOUT • PORTRAIT OF A FILMMAKER",
