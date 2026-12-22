@@ -9,7 +9,7 @@ export default function Footer() {
   const { footer, socials } = siteSettings;
 
   return (
-    <footer className="relative z-10 pt-24 pb-12">
+    <footer className="relative z-10 pt-10 md:pt-12 pb-12">
       <div className="max-w-[1400px] mx-auto px-5 md:px-8">
         {/* Large Monogram Headline */}
         <div

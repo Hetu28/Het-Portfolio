@@ -72,7 +72,7 @@ export default function Experience() {
   );
 
   return (
-    <section id="experience" className="relative z-10 pt-4 md:pt-6 pb-20 md:pb-28 overflow-hidden">
+    <section id="experience" className="relative z-10 py-10 md:py-12 overflow-hidden">
       <div className="max-w-[1400px] mx-auto px-5 md:px-8">
         {/* =========================================================================
             SECTION 1: ON-SET CONTRIBUTIONS MATRIX
@@ -202,7 +202,7 @@ export default function Experience() {
         {/* =========================================================================
             SECTION 2: FREELANCE COLLABORATIONS
             ========================================================================= */}
-        <div className="mt-8 sm:mt-10 pt-28 sm:pt-36 md:pt-44 lg:pt-48 border-t border-white/[0.08]">
+        <div className="mt-8 sm:mt-10 pt-20 md:pt-24 border-t border-white/[0.08]">
           {/* Eyebrow */}
           <div className="flex items-center gap-3 mb-4">
             <span className="w-6 h-px bg-white/25" />

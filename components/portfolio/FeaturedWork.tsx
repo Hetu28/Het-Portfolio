@@ -49,7 +49,7 @@ export default function FeaturedWork() {
 
   return (
     <>
-      <section id="work" className="relative z-10 py-24 md:py-36">
+      <section id="work" className="relative z-10 py-10 md:py-12">
         <div className="max-w-[1400px] mx-auto px-5 md:px-8">
           {/* Eyebrow */}
           <div className="flex items-center gap-3 mb-6">

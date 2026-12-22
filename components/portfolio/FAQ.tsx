@@ -13,7 +13,7 @@ export default function FAQ() {
   };
 
   return (
-    <section id="faq" className="relative z-10 pt-16 md:pt-20 pb-20 md:pb-28 overflow-hidden">
+    <section id="faq" className="relative z-10 py-10 md:py-12 overflow-hidden">
       <div className="max-w-[1400px] mx-auto px-5 md:px-8">
         {/* Main 2-Column Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
@@ -21,7 +21,7 @@ export default function FAQ() {
           {/* =========================================================================
               LEFT COLUMN: Title, Descriptive Body & Quick Contact
               ========================================================================= */}
-          <div className="lg:col-span-5 lg:sticky lg:top-28">
+          <div className="lg:col-span-5">
             {/* Eyebrow */}
             <div className="flex items-center gap-3 mb-4">
               <span className="w-6 h-px bg-white/25" />

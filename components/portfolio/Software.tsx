@@ -5,7 +5,7 @@ import { softwareList } from "@/data/software";
 
 export default function Software() {
   return (
-    <section className="relative z-10 section-y">
+    <section className="relative z-10 section-y !py-10 md:!py-12">
       <div className="max-w-[1400px] mx-auto px-5 md:px-8">
         <div className="flex items-center gap-3 mb-6">
           <span className="w-6 h-px bg-white/25" />

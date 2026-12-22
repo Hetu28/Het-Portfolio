@@ -52,7 +52,7 @@ export default function Showreel() {
 
   return (
     <>
-      <section id="showreel" className="relative z-10 pt-0 pb-24 md:pb-36">
+      <section id="showreel" className="relative z-10 pt-0 pb-10 md:pb-12">
         <div className="max-w-[1400px] mx-auto px-5 md:px-8">
           {/* Eyebrow flanked by matching designed line elements */}
           <div className="flex items-center gap-3 mb-6">
@@ -65,10 +65,10 @@ export default function Showreel() {
 
           {/* Dynamic Gradient Heading */}
           <motion.h2
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
+            viewport={{ once: true, amount: 0.05 }}
+            transition={{ duration: 0.6 }}
             className="leading-[1.05] sm:leading-[1.02] tracking-[-0.03em] font-black text-[44px] sm:text-[60px] md:text-[86px] lg:text-[110px]"
           >
             <span className="block gradient-text pb-1 sm:pb-2">Before you know my work,</span>
@@ -84,7 +84,7 @@ export default function Showreel() {
             <div
               className="relative overflow-hidden rounded-[28px] border border-white/[0.08] bg-[#090909]"
               style={{
-                aspectRatio: "21/9",
+                aspectRatio: "16/9",
                 boxShadow: "0 40px 120px -40px var(--glow)",
               }}
             >

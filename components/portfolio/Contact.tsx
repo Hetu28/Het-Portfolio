@@ -20,7 +20,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative z-10 section-y">
+    <section id="contact" className="relative z-10 section-y !py-10 md:!py-12">
       <div className="max-w-[1400px] mx-auto px-5 md:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Left Column Info */}
