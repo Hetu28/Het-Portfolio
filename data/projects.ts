@@ -29,6 +29,7 @@ export interface Project {
   client?: string;
   deliverables?: string[];
   type?: "video" | "behance" | "gallery";
+  award?: string;
   stills?: ProjectStill[];
   behanceUrl?: string;
   technicalSpecs?: TechnicalSpecs;
@@ -65,6 +66,7 @@ export const featuredProjects: Project[] = [
     category: "Short Film",
     role: "Cinematographer (DOP)",
     year: "2026",
+    award: "AUIFMF Winner · Best Cinematography — Short Film 2026",
     duration: "25 min",
     image: "/images/pole-47.jpg",
     type: "behance",

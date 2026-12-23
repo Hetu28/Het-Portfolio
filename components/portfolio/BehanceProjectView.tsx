@@ -140,13 +140,88 @@ export default function BehanceProjectView({
           2. CENTERED HERO PRESENTATION
           ========================================================================= */}
       <div className="px-4 sm:px-8 md:px-12 pt-8 sm:pt-16 pb-8 sm:pb-12 flex flex-col items-center text-center">
-        {/* Center Pill Badge */}
-        <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-black/60 border border-white/10 text-[10px] sm:text-[11px] font-mono tracking-[0.18em] uppercase text-white/80 mb-5 sm:mb-6 max-w-full truncate">
-          <span className="w-2 h-2 rounded-full bg-[#FF0000] shrink-0" />
-          <span className="truncate">{project.category ? project.category.toUpperCase() : "CINEMATOGRAPHY (DOP)"}</span>
-          <span className="text-white/30">•</span>
-          <span>{project.year}</span>
-        </div>
+        {/* Center Pill Badge (omitted when award laurel already displays category & year) */}
+        {!project.award && (
+          <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-black/60 border border-white/10 text-[10px] sm:text-[11px] font-mono tracking-[0.18em] uppercase text-white/80 mb-3 sm:mb-4 max-w-full truncate">
+            <span className="w-2 h-2 rounded-full bg-[#FF0000] shrink-0" />
+            <span className="truncate">{project.category ? project.category.toUpperCase() : "CINEMATOGRAPHY (DOP)"}</span>
+            <span className="text-white/30">•</span>
+            <span>{project.year}</span>
+          </div>
+        )}
+
+        {/* Film Festival Laurel Award Lockup (if present) */}
+        {project.award && (
+          <div className="inline-flex items-center justify-center gap-3 sm:gap-4 mb-5 sm:mb-6 px-2">
+            {/* Left Laurel Branch */}
+            <svg
+              width="36"
+              height="56"
+              viewBox="0 0 36 56"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-7 h-11 sm:w-9 sm:h-14 text-[#FF0000] shrink-0"
+              aria-hidden="true"
+            >
+              <path
+                d="M28 50C16 44 10 32 12 16C12.8 9.5 16 4 21 2"
+                stroke="currentColor"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+                opacity="0.7"
+              />
+              <path d="M23 47C17 47 14 43 16 39C20 40 23 43 23 47Z" fill="currentColor" />
+              <path d="M17 41C11 40 8 35 11 31C15 33 17 37 17 41Z" fill="currentColor" />
+              <path d="M13 33C7 31 5 26 8 22C12 24 14 29 13 33Z" fill="currentColor" />
+              <path d="M12 24C6 21 5 16 9 12C13 15 14 20 12 24Z" fill="currentColor" />
+              <path d="M14 15C9 11 10 6 14 4C17 7 17 12 14 15Z" fill="currentColor" />
+              <path d="M26 42C24 37 26 33 30 33C29 37 28 40 26 42Z" fill="currentColor" opacity="0.85" />
+              <path d="M20 34C18 29 21 25 25 26C24 30 22 33 20 34Z" fill="currentColor" opacity="0.85" />
+              <path d="M17 25C16 20 19 17 23 18C22 22 19 24 17 25Z" fill="currentColor" opacity="0.85" />
+              <path d="M17 16C17 12 20 9 23 11C22 14 19 16 17 16Z" fill="currentColor" opacity="0.85" />
+            </svg>
+
+            <div className="flex flex-col items-center text-center leading-tight">
+              <span className="text-[10px] sm:text-[11px] font-mono tracking-[0.24em] uppercase text-[#FF0000] font-bold">
+                ★ AUIFMF WINNER ★
+              </span>
+              <span className="text-[11px] sm:text-xs font-mono tracking-[0.18em] uppercase text-white font-semibold mt-1">
+                BEST CINEMATOGRAPHY
+              </span>
+              <span className="text-[9px] sm:text-[10px] font-mono tracking-[0.22em] uppercase text-white/55 mt-0.5">
+                SHORT FILM · {project.year}
+              </span>
+            </div>
+
+            {/* Right Laurel Branch (mirrored) */}
+            <svg
+              width="36"
+              height="56"
+              viewBox="0 0 36 56"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-7 h-11 sm:w-9 sm:h-14 text-[#FF0000] shrink-0 scale-x-[-1]"
+              aria-hidden="true"
+            >
+              <path
+                d="M28 50C16 44 10 32 12 16C12.8 9.5 16 4 21 2"
+                stroke="currentColor"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+                opacity="0.7"
+              />
+              <path d="M23 47C17 47 14 43 16 39C20 40 23 43 23 47Z" fill="currentColor" />
+              <path d="M17 41C11 40 8 35 11 31C15 33 17 37 17 41Z" fill="currentColor" />
+              <path d="M13 33C7 31 5 26 8 22C12 24 14 29 13 33Z" fill="currentColor" />
+              <path d="M12 24C6 21 5 16 9 12C13 15 14 20 12 24Z" fill="currentColor" />
+              <path d="M14 15C9 11 10 6 14 4C17 7 17 12 14 15Z" fill="currentColor" />
+              <path d="M26 42C24 37 26 33 30 33C29 37 28 40 26 42Z" fill="currentColor" opacity="0.85" />
+              <path d="M20 34C18 29 21 25 25 26C24 30 22 33 20 34Z" fill="currentColor" opacity="0.85" />
+              <path d="M17 25C16 20 19 17 23 18C22 22 19 24 17 25Z" fill="currentColor" opacity="0.85" />
+              <path d="M17 16C17 12 20 9 23 11C22 14 19 16 17 16Z" fill="currentColor" opacity="0.85" />
+            </svg>
+          </div>
+        )}
 
         {/* Giant Centered Title */}
         <h1

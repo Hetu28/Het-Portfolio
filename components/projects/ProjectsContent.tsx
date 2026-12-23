@@ -295,9 +295,30 @@ export default function ProjectsContent() {
                     <div className="p-6 sm:p-8 flex flex-col flex-grow justify-between bg-gradient-to-b from-transparent to-[#070708]/95">
                       <div>
                         <div className="flex items-baseline justify-between gap-4 mb-2">
-                          <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight group-hover:text-white transition-colors">
-                            {project.title}
-                          </h3>
+                          <div className="flex flex-wrap items-center gap-2.5 min-w-0">
+                            <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight group-hover:text-white transition-colors">
+                              {project.title}
+                            </h3>
+                            {project.award && (
+                              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/[0.04] border border-[#FF0000]/40 text-[10px] font-mono tracking-[0.14em] uppercase text-white/90 font-semibold shrink-0">
+                                <svg width="10" height="14" viewBox="0 0 36 56" fill="none" className="text-[#FF0000] shrink-0" aria-hidden="true">
+                                  <path d="M23 47C17 47 14 43 16 39C20 40 23 43 23 47Z" fill="currentColor" />
+                                  <path d="M17 41C11 40 8 35 11 31C15 33 17 37 17 41Z" fill="currentColor" />
+                                  <path d="M13 33C7 31 5 26 8 22C12 24 14 29 13 33Z" fill="currentColor" />
+                                  <path d="M12 24C6 21 5 16 9 12C13 15 14 20 12 24Z" fill="currentColor" />
+                                  <path d="M14 15C9 11 10 6 14 4C17 7 17 12 14 15Z" fill="currentColor" />
+                                </svg>
+                                <span>AUIFMF Winner</span>
+                                <svg width="10" height="14" viewBox="0 0 36 56" fill="none" className="text-[#FF0000] shrink-0 scale-x-[-1]" aria-hidden="true">
+                                  <path d="M23 47C17 47 14 43 16 39C20 40 23 43 23 47Z" fill="currentColor" />
+                                  <path d="M17 41C11 40 8 35 11 31C15 33 17 37 17 41Z" fill="currentColor" />
+                                  <path d="M13 33C7 31 5 26 8 22C12 24 14 29 13 33Z" fill="currentColor" />
+                                  <path d="M12 24C6 21 5 16 9 12C13 15 14 20 12 24Z" fill="currentColor" />
+                                  <path d="M14 15C9 11 10 6 14 4C17 7 17 12 14 15Z" fill="currentColor" />
+                                </svg>
+                              </span>
+                            )}
+                          </div>
                           <span className="font-serif-editorial italic text-sm sm:text-base text-[var(--accent)] shrink-0">
                             {project.role}
                           </span>

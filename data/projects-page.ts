@@ -18,6 +18,7 @@ export interface ProjectPageItem {
   stills?: ProjectStill[];
   behanceUrl?: string;
   technicalSpecs?: TechnicalSpecs;
+  award?: string;
 }
 
 export interface CategoryFilter {
@@ -400,6 +401,7 @@ export const allProjectsList: ProjectPageItem[] = [
     role: "Cinematographer (DOP)",
     year: "2026",
     duration: "25 min",
+    award: "AUIFMF Winner · Best Cinematography — Short Film 2026",
     image:
       "/images/pole-47.jpg",
     type: "behance",
