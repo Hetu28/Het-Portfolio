@@ -5,7 +5,7 @@ import AboutContent from "@/components/about/AboutContent";
 import Footer from "@/components/portfolio/Footer";
 
 export const metadata: Metadata = {
-  title: "Het Patel",
+  title: "Hetu Creatives",
   description:
     "Discover the cinematic journey, visual philosophy, camera craft, and production history of filmmaker & director Het Patel.",
 };

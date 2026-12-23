@@ -6,11 +6,11 @@ import Footer from "@/components/portfolio/Footer";
 import SmoothScroll from "@/components/portfolio/SmoothScroll";
 
 export const metadata: Metadata = {
-  title: "Het Patel",
+  title: "Hetu Creatives",
   description:
     "Explore the curated filmography, commercial campaigns, narrative shorts, and cinematography portfolio of Het Patel.",
   openGraph: {
-    title: "Het Patel",
+    title: "Hetu Creatives",
     description:
       "Explore the curated filmography, commercial campaigns, narrative shorts, and cinematography portfolio of Het Patel.",
     type: "website",
