@@ -10,17 +10,17 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Het Patel",
+  title: "Hetu Creatives",
   description:
     "Independent filmmaker based in India. Direction, cinematography and editing for narrative shorts, commercials, documentaries and music videos.",
   openGraph: {
-    title: "Het Patel",
+    title: "Hetu Creatives",
     description: "Creating stories that deserve to be remembered.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Het Patel",
+    title: "Hetu Creatives",
     description: "Creating stories that deserve to be remembered.",
   },
   icons: {

@@ -60,7 +60,7 @@ export const siteSettings: SiteSettings = {
   tagline: "Director • Cinematographer • Editor • Storyteller",
   location: "Mumbai, India",
   email: "hetucreatives@gmail.com",
-  phone: "+91 8169313780",
+  phone: "+91 8169912844",
   cta: "Contact",
   nav: [
     { label: "Home", href: "/" },
@@ -106,7 +106,7 @@ export const siteSettings: SiteSettings = {
     heading: "Let's make something\nunforgettable.",
     subheading: "Available for select directing, cinematography and editing commissions worldwide.",
     email: "hetucreatives@gmail.com",
-    phone: "+91 8169313780",
+    phone: "+91 8169912844",
     location: "Mumbai, India",
   },
   socials: {

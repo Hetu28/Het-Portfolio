@@ -336,7 +336,7 @@ export default function ContactContent() {
                 </label>
                 <input
                   type="tel"
-                  placeholder="+91 8169313780"
+                  placeholder="+91 70024 18024"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   className="w-full bg-white/[0.03] border border-white/15 focus:border-[var(--accent)] rounded-xl px-5 py-4 text-[15px] text-white placeholder-white/20 transition outline-none"
@@ -370,7 +370,7 @@ export default function ContactContent() {
                 </label>
                 <input
                   type="text"
-                  placeholder="Instagram, Vimeo, recommendation..."
+                  placeholder="Instagram, YouTube, recommendation..."
                   value={formData.referral}
                   onChange={(e) => setFormData({ ...formData, referral: e.target.value })}
                   className="w-full bg-white/[0.03] border border-white/15 focus:border-[var(--accent)] rounded-xl px-5 py-4 text-[15px] text-white placeholder-white/20 transition outline-none"
