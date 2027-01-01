@@ -27,6 +27,14 @@ export default function ProjectsContent() {
 
   useEffect(() => {
     setMounted(true);
+    const params = new URLSearchParams(window.location.search);
+    const projectId = params.get("project");
+    if (projectId) {
+      const match = allProjectsList.find((p) => p.id === projectId);
+      if (match) {
+        setActiveProjectModal(match);
+      }
+    }
   }, []);
 
   useEffect(() => {
