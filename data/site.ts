@@ -78,7 +78,7 @@ export const siteSettings: SiteSettings = {
     bio: "I’m an independent filmmaker from India. I direct, shoot, and edit with one simple goal: making sure whatever we put on screen stays in your head long after the lights come back up.",
     stats: [
       { value: "4+", label: "Years" },
-      { value: "30+", label: "Projects" },
+      { value: "35+", label: "Projects" },
       { value: "3", label: "Brands" },
     ],
   },
@@ -96,7 +96,7 @@ export const siteSettings: SiteSettings = {
     image: "https://images.unsplash.com/photo-1534951258346-c31a2e0ff914?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
     stats: [
       { number: 4, suffix: "+", label: "Years Experience" },
-      { number: 30, suffix: "+", label: "Projects Completed" },
+      { number: 35, suffix: "+", label: "Projects Completed" },
       { number: 3, suffix: "", label: "Brands Worked With" },
       { number: 5, suffix: "+", label: "Films Produced" },
     ],
