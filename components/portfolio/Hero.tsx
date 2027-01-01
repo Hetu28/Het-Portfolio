@@ -149,7 +149,7 @@ export default function Hero() {
               </div>
               <div className="h-8 w-px bg-white/10" />
               <div>
-                <div className="text-3xl font-serif-editorial">30+</div>
+                <div className="text-3xl font-serif-editorial">35+</div>
                 <div className="text-[10px] tracking-[0.28em] text-white/50 uppercase mt-1">
                   Projects
                 </div>
